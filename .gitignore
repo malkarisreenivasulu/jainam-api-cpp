@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+build/
+cmake-build-*/
+out/
+dist/
+.cache/
+.DS_Store
+*.log
+*.pem
+*.key
+compile_commands.json
